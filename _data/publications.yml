@@ -24,7 +24,7 @@
   year: 2026
   venue: Blood (commentary)
   doi: 10.1182/blood.2026035942
-  featured: true
+  featured: false
   image: ""
   tags:
     - notch-signaling
