@@ -19,6 +19,17 @@
 #   doi:   (the journal DOI)   and   venue:   (the journal name)
 # and both buttons appear. Until then it is labeled "bioRxiv (preprint)".
 # ---------------------------------------------------------------
+- id: Notch_CAR-T
+  title: "Built to last: NOTCH1 truncations to boost CAR T cells]One-carbon metabolism sustains effector T cell function through cell-surface glycosylation"
+  year: 2026
+  venue: Blood
+  doi: 10.1182/blood.2026035942
+  featured: true
+  image: ""
+  tags:
+    - notch-signaling
+  authors: "Mohammed Mutaher, Ivan Maillard"
+
 
 - id: folate_glycosylation
   title: "One-carbon metabolism sustains effector T cell function through cell-surface glycosylation"
@@ -29,7 +40,7 @@
   tags:
     - metabolism
     - crispr-screens
-  authors: "Peng Wang, Amy Yu, Mohammed Mutaher, Almut S. Eisele, Sarah Mouche, Kaitlyn Hung, Reece C. Larson, Madeline Gish, Margaret Zimmer, Jeanette R. Brook, Miriam McNerney, Lea Hammer, Arjun Garg, Efrat Ozeri, Alan Y. L. Wong, Boryana Petrova, Michal Weitman, Ramon C. Sun, Jerome Tamburini, Mathias Wenes, Marc Schwartz, Nir Hacohen, Naama Kanarek"
+  authors: "Peng Wang*, Amy Yu*, Mohammed Mutaher, Almut S. Eisele, Sarah Mouche, Kaitlyn Hung, Reece C. Larson, Madeline Gish, Margaret Zimmer, Jeanette R. Brook, Miriam McNerney, Lea Hammer, Arjun Garg, Efrat Ozeri, Alan Y. L. Wong, Boryana Petrova, Michal Weitman, Ramon C. Sun, Jerome Tamburini, Mathias Wenes, Marc Schwartz, Nir Hacohen, Naama Kanarek"
 
 - id: tcf7_trim28
   title: "Discovery of Tcf7 regulators with clonally-resolved CRISPR screens identifies Trim28 as a mediator of CD8 T cell differentiation in tumors"
